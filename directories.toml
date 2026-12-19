@@ -1,0 +1,29 @@
+# Chemins relatifs (à la racine du projet, ou à [linux].root sous Linux) ou absolus.
+# Si un chemin configuré n'existe pas, le chemin de [defaults] est utilisé.
+# Sous Linux, les chemins de [defaults] sont toujours utilisés.
+
+[paths]
+inputs  = "M:/inputs"    # vidéos d'entrée
+outputs = "M:/outputs"   # fichiers de sortie
+hashes  = "hashes"       # log des hashes de chaque filtre (utile pour l'étude)
+
+# audio/vidéos générées pendant le traitement
+[paths.cache]
+root        = "N:/cache"
+progressive = "M:/cache/progressive"
+doc         = "M:/cache/doc"
+audio       = "M:/cache/audio"
+
+# Valeurs par défaut : ne pas modifier.
+[defaults]
+inputs  = "inputs"
+outputs = "outputs"
+
+[defaults.cache]
+root        = "cache"
+progressive = "cache/progressive"
+doc         = "cache/doc"
+audio       = "cache/audio"
+
+[linux]
+root = "/opt/mco"
