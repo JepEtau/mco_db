@@ -1,5 +1,3 @@
 [editions]
 discard = ["a", "s0"]
 
-[settings]
-# language = "en"
