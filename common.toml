@@ -1,3 +1,7 @@
 [editions]
 discard = ["a", "s0"]
 
+# Default settings for functionnalities
+[replace]
+auto_replace_bounds = ["j"]
+

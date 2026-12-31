@@ -1,2 +1,8 @@
 [common]
 format = "wav"
+
+[common.fr]
+ref_edition = "k"
+
+[common.en]
+ref_edition = "f"

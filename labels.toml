@@ -1,0 +1,16 @@
+[chapter_names.fr]
+g_debut = "Générique de début"
+prec = "Précédemment..."
+episode = "Episode"
+asuivre = "A suivre..."
+doc = "Documentaire"
+g_fin = "Générique de fin"
+
+
+[chapter_names.en]
+g_debut = "Opening credits"
+prec = "Previously..."
+episode = "Episode"
+asuivre = "To follow..."
+doc = "Documentary"
+g_fin = "End credits"
